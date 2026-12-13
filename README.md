@@ -4,6 +4,8 @@
 
 [Live site](https://boringui.dev/) · [Components](https://boringui.dev/components/) · [Installation](https://boringui.dev/docs/) · [Development notes](docs/development-notes.md)
 
+[![BoringUI — Boring until you touch it](https://boringui.dev/metadata/og.png)](https://boringui.dev/brand/)
+
 ## Start here
 
 This repository is the public home for BoringUI's project overview and development notes. Current components are installed from the live registry at [boringui.dev](https://boringui.dev/). The early demo implementation that used to live here has been removed in favor of that registry and the notes below.
@@ -47,6 +49,11 @@ Early on, Boring meant minimal, useful, and consistent. The sharper question now
 
 - `docs/development-notes.md` — harder-won lessons from component work.
 - `LICENSE` — the MIT license for this repository.
+
+## Film and brand assets
+
+- [Watch the 32-second product film](https://boringui.dev/brand/boringui.mp4)
+- [Brand page and downloads](https://boringui.dev/brand/)
 
 ## Contributing
 
